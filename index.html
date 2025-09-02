@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learn Hacking</title>
+  <link rel="stylesheet" href="./assets/style.css">
+</head>
+<body>
+  
+  <header>
+
+    <div>
+
+    <h1 id="titulo-nivel-alto">Learn Hacking: SQL Injection</h1>
+    <hr>
+
+    <nav>
+      <div>
+        <h3 class="titulo-nivel-baixo">Menu de navegação</h3>
+      </div>
+      <ul class="lista-sem-marcadores">
+        <li><a href="#secao-introducao">Introdução</a></li>
+        <li><a href="#secao-impactos">Impactos de uma invasão bem sucedida</a></li>
+        <li><a href="#secao-identificar-sql">Como identificar um SQL injection na sua aplicação?</a></li>
+      </ul>
+
+
+
+    </nav>
+
+    </div>
+
+    <style>
+
+    </style>
+
+  </header>
+
+  <hr>
+
+  <main>
+
+    <section>
+      
+      <div>
+        
+      </div>
+      <h2 id="secao-introducao" class="titulo-nivel-baixo">Introdução</h2>
+      <p style="color:white">
+        Injeção de SQL (SQLi) é uma vulnerabilidade de segurança na web que permite que um invasor
+        interfira nas consultas que um aplicativo realiza ao seu banco de dados.
+        Isso pode permitir que um invasor visualize dados que normalmente não consegue recuperar.
+      </p>
+
+      <div class="img-example">
+        <img src="./img/svg/sql-injection.svg" alt="">
+      </div>
+      
+
+    </section>
+
+    <section>
+      <h2 id="secao-impactos" class="titulo-nivel-baixo">Impactos da exploração bem-sucedido</h2>
+
+      <div>
+        <p>Um ataque de injeção de SQL bem-sucedido pode resultar em acesso não autorizado a dados confidenciais, como:</p>
+        <div class="container-lista">
+        <ul class="destaque-lista">
+          <li>Senhas</li>
+          <li style="color: red">Cartões de crédito</li>
+          <li>Informações pessoais do usuário</li>
+        </ul>
+        </div>
+
+      </div>
+      
+
+    </section>
+
+    <section>
+      <div>
+        <h2 id="secao-identificar-sql" class="titulo-nivel-baixo">Como identificar um SQL injection na sua aplicação?</h2>
+        <ul class="lista-sem-marcadores">
+          <li>Manualmente, poderiamos inserior (<strong>'</strong>) no campo onde exige uma consulta de banco de dados e procurar por erros na aplicação.</li>
+          <li>Entradas booleanas, como <strong>(OR 1=1)</strong> ou <strong>(OR 1=2)</strong></li>
+          <li>Cargas úteis projetadas para disparar atrasos de tempo quando executadas em uma consulta SQL e procurar diferenças no tempo de resposta.</li>
+        </ul>
+      </div>
+      
+    </section>
+
+  </main>
+
+  <hr>
+
+  <footer>
+      <div>
+        <p style="color:#4CF000"><strong>Contatos</strong></p>
+        <ul>
+          <li>Email: xxxx@gmail.com</li>
+          <li>Whatsapp: +55 (99) 9 9999 9999</li>
+          <li></li>
+        </ul>
+      </div>
+
+  </footer>
+
+</body>
+</html>
